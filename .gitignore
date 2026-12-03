@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local Python packages
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated files
+embarques.csv
+
+# enviroment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local system and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
